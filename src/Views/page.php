@@ -8,17 +8,17 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=Edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		
-		<link rel="stylesheet" href="css/animate.min.css">
-		<link rel="stylesheet" href="css/bootstrap.min.css">
-		<link rel="stylesheet" href="css/font-awesome.min.css">
+		<link rel="stylesheet" href="/css/animate.min.css">
+		<link rel="stylesheet" href="/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/css/font-awesome.min.css">
 		<link href='http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700' rel='stylesheet' type='text/css'>
-		<link rel="stylesheet" href="css/templatemo-style.css">
-		<script src="js/jquery.js"></script>
-		<script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.singlePageNav.min.js"></script>
-		<script src="js/typed.js"></script>
-		<script src="js/wow.min.js"></script>
-		<script src="js/custom.js"></script>
+		<link rel="stylesheet" href="/css/templatemo-style.css">
+		<script src="/js/jquery.js"></script>
+		<script src="/js/bootstrap.min.js"></script>
+        <script src="/js/jquery.singlePageNav.min.js"></script>
+		<script src="/js/typed.js"></script>
+		<script src="/js/wow.min.js"></script>
+		<script src="/js/custom.js"></script>
 	</head>
 	<body id="top">
 
@@ -218,7 +218,7 @@
     				</div>
     				<div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-    					   <img src="images/portfolio-img1.jpg" class="img-responsive" alt="portfolio img 1">
+    					   <img src="/images/portfolio-img1.jpg" class="img-responsive" alt="portfolio img 1">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Un</h4>
                                     <p>Création d'une application de gestion de contenu sur mesure.</p>
@@ -228,7 +228,7 @@
     				</div>
     				<div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img2.jpg" class="img-responsive" alt="portfolio img 2">
+                           <img src="/images/portfolio-img2.jpg" class="img-responsive" alt="portfolio img 2">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Deux</h4>
                                     <p>Développement d'une plateforme d'e-commerce innovante.</p>
@@ -238,7 +238,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img3.jpg" class="img-responsive" alt="portfolio img 3">
+                           <img src="/images/portfolio-img3.jpg" class="img-responsive" alt="portfolio img 3">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Trois</h4>
                                     <p>Conception d'une application mobile pour la gestion des événements.</p>
@@ -248,7 +248,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img4.jpg" class="img-responsive" alt="portfolio img 4">
+                           <img src="/images/portfolio-img4.jpg" class="img-responsive" alt="portfolio img 4">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Quatre</h4>
                                     <p>Refonte et modernisation d'un site web d'entreprise.</p>
@@ -258,7 +258,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img3.jpg" class="img-responsive" alt="portfolio img 3">
+                           <img src="/images/portfolio-img3.jpg" class="img-responsive" alt="portfolio img 3">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Cinq</h4>
                                     <p>Développement d'une solution de gestion interne pour une PME.</p>
@@ -268,7 +268,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img4.jpg" class="img-responsive" alt="portfolio img 4">
+                           <img src="/images/portfolio-img4.jpg" class="img-responsive" alt="portfolio img 4">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Six</h4>
                                     <p>Application mobile de réservation et de suivi de services.</p>
@@ -278,7 +278,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img1.jpg" class="img-responsive" alt="portfolio img 1">
+                           <img src="/images/portfolio-img1.jpg" class="img-responsive" alt="portfolio img 1">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Sept</h4>
                                     <p>Plateforme éducative en ligne avec fonctionnalités interactives.</p>
@@ -288,7 +288,7 @@
                     </div>
                     <div class="col-md-3 col-sm-6 col-xs-12 wow fadeIn" data-wow-offset="50" data-wow-delay="0.6s">
                         <div class="portfolio-thumb">
-                           <img src="images/portfolio-img2.jpg" class="img-responsive" alt="portfolio img 2">
+                           <img src="/images/portfolio-img2.jpg" class="img-responsive" alt="portfolio img 2">
                                 <div class="portfolio-overlay">
                                     <h4>Projet Huit</h4>
                                     <p>Développement d'une API pour connecter différents services.</p>
